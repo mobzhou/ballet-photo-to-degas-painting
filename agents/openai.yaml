@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ballet Photo to Degas Painting"
+  short_description: "Create soft, atmospheric Degas-inspired ballet paintings"
+  default_prompt: "Use $ballet-photo-to-degas-painting to transform this ballet photo into a soft, atmospheric Degas-inspired oil painting with broken contours and selective detail."
